@@ -6,8 +6,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=F7DF1E&center=true&vCenter=true&width=620&lines=Frontend+Developer+%7C+Network+Engineer;Vue+3+%C2%B7+TypeScript+%C2%B7+Nuxt+%C2%B7+Go;From+elegant+interfaces+to+packet-level+engineering" alt="Frontend Developer | Network Engineer" />
 </a>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-konst--portfolio.vercel.app-007ACC?style=for-the-badge&logo=vercel&logoColor=white)](https://konst-portfolio.vercel.app)
-
 </div>
 
 ## 🧑‍💻 About me
