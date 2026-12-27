@@ -33,6 +33,7 @@
 ![Sass](https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![WebAssembly](https://img.shields.io/badge/WebAssembly-654FF0?style=for-the-badge&logo=webassembly&logoColor=white)
 ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white)
 
 **Backend & networking**
@@ -48,6 +49,7 @@
 
 | Project | What it is | Stack |
 | --- | --- | --- |
+| [**pixel-forge**](https://github.com/it2konst/pixel-forge) · [live](https://pixel-forge-two-lemon.vercel.app) | A smart image optimizer in the browser: pick a quality goal and it finds the smallest AVIF, WebP or JPEG that meets it, measured by SSIM. Batch processing, `srcset` sizes and ready `<picture>` markup. Installable, works offline | Vue 3 · TypeScript · WebAssembly · Web Workers · Vuetify · Vitest |
 | [**canvas-forge**](https://github.com/it2konst/canvas-forge) · [live](https://canvas-forge-beta.vercel.app) | A Paint-style image editor in the browser: 11 tools, layers, selection and clipboard, zoom up to 6400% and undo for every change. Installable, works offline | Vue 3 · TypeScript · Canvas API · Vuetify · Vitest |
 | [**svg-forge**](https://github.com/it2konst/svg-forge) · [live](https://svg-forge-two.vercel.app) | An SVG optimizer in the browser: SVGO 4 in Web Workers, batch processing, export as a Vue component, CSS or an SVG sprite. Installable, works offline | Vue 3 · TypeScript · SVGO · Vuetify · Vitest |
 | [**passforge**](https://github.com/it2konst/passforge) · [live](https://htmlpreview.github.io/?https://github.com/it2konst/passforge/blob/main/index.html) | A password generator in one file with zero dependencies and zero network requests: unbiased crypto-grade randomness and a strength meter based on real entropy | HTML · CSS · JavaScript |
